@@ -1,4 +1,3 @@
-# Code of Conduct
 ###### (Contributor Covenant 1.4.0 for Contententstack's Contributors)
 
 ***
